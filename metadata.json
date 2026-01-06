@@ -1,0 +1,7 @@
+{
+  "name": "EduAgent Admin Dashboard",
+  "description": "An agentic administrative dashboard powered by Gemini, capable of querying student data, performing analytics, and assisting administrators through natural language.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
